@@ -473,7 +473,7 @@ export default function HomePage() {
                   From the Studio
                 </h2>
               </div>
-              
+              <a
                 href="https://studiohamedouattara.com/blogs/studio-journal"
                 target="_blank"
                 rel="noopener noreferrer"
