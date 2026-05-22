@@ -459,6 +459,88 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* ════════════════════════════════════════ STUDIO JOURNAL */}
+      <section className="bg-black py-24 px-6 md:px-16">
+        <div className="mx-auto max-w-6xl">
+          <Reveal>
+            <div className="mb-16 flex items-end justify-between">
+              <div>
+                <p className="mb-4 font-body text-[11px] tracking-[0.3em] text-gold uppercase">
+                  Studio Journal
+                </p>
+                <h2 className="font-display text-[clamp(1.9rem,3.8vw,2.9rem)] font-bold text-white-warm">
+                  From the Studio
+                </h2>
+              </div>
+              
+                href="https://studiohamedouattara.com/blogs/studio-journal"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden md:inline-flex items-center gap-2 border-b border-gold/25 pb-px font-body text-[11px] tracking-[0.22em] text-gold uppercase transition-colors duration-200 hover:border-gold"
+              >
+                All articles ↗
+              </a>
+            </div>
+          </Reveal>
+
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+            {[
+              {
+                category: "PROCESS",
+                title: "Recycling, Reinventing, Radiating",
+                excerpt: "How Studio SHO transforms discarded oil drums into sculptural furniture rooted in Sahelian architectural memory.",
+                href: "https://studiohamedouattara.com/blogs/studio-journal/hamed-ouattara-sho-recycling-reinventing-radiating",
+              },
+              {
+                category: "TERRITOIRE",
+                title: "A living space between Ouagadougou and Atlanta",
+                excerpt: "On the meaning of working from Burkina Faso — and why geography is never neutral in contemporary art.",
+                href: "https://studiohamedouattara.com/blogs/studio-journal/a-living-space-where-i-connect-material-memory-and-the-future-between-ouagadougou-and-atlanta",
+              },
+              {
+                category: "REGARD",
+                title: "The Origins and Meaning of Design",
+                excerpt: "Design is not decoration. It is the materialisation of a way of seeing the world — and of choosing which world to build.",
+                href: "https://studiohamedouattara.com/blogs/studio-journal/the-origins-and-meaning-of-design",
+              },
+            ].map(({ category, title, excerpt, href }, i) => (
+              <Reveal key={title} delay={i * 80}>
+                
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block border border-white/10 p-8 transition-all duration-300 hover:border-gold"
+                >
+                  <p className="mb-4 font-body text-[10px] tracking-[0.22em] text-gold uppercase">
+                    {category}
+                  </p>
+                  <h3 className="mb-4 font-display text-[1.05rem] font-semibold leading-snug text-white-warm transition-colors duration-200 group-hover:text-gold">
+                    {title}
+                  </h3>
+                  <p className="mb-6 font-body text-[12px] leading-relaxed text-white-warm/50">
+                    {excerpt}
+                  </p>
+                  <span className="font-body text-[10px] tracking-[0.22em] text-gold uppercase">
+                    Read more ↗
+                  </span>
+                </a>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="mt-10 text-center md:hidden">
+            
+              href="https://studiohamedouattara.com/blogs/studio-journal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-body text-[11px] tracking-[0.22em] text-gold uppercase"
+            >
+              All articles ↗
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
