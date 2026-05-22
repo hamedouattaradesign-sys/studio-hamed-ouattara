@@ -474,7 +474,7 @@ export default function HomePage() {
                 </h2>
               </div>
               <a
-                href="https://studiohamedouattara.com/blogs/studio-journal"
+                href="https://studiohamedouattara.com/blogs/studio-insights"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden md:inline-flex items-center gap-2 border-b border-gold/25 pb-px font-body text-[11px] tracking-[0.22em] text-gold uppercase transition-colors duration-200 hover:border-gold"
@@ -531,7 +531,7 @@ export default function HomePage() {
 
           <div className="mt-10 text-center md:hidden">
             <a
-              href="https://studiohamedouattara.com/blogs/studio-journal"
+              href="https://studiohamedouattara.com/blogs/studio-insights"
               target="_blank"
               rel="noopener noreferrer"
               className="font-body text-[11px] tracking-[0.22em] text-gold uppercase"
