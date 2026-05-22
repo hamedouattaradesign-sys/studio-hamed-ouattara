@@ -125,6 +125,8 @@ const works = [
 ];
 
 const pressItems = [
+  { name: "V&A Museum",             role: "Museum Collection",      location: "London, UK"             },
+  { name: "Centre Pompidou",        role: "Museum Collection",      location: "Paris, France"          },
   { name: "Brooklyn Museum",        role: "Museum Collection",      location: "New York, USA"          },
   { name: "Friedman Benda Gallery", role: "Gallery Representation", location: "New York, USA"          },
   { name: "Homo Faber 2026",        role: "Exhibition Feature",     location: "Venice, Italy"          },
@@ -402,8 +404,7 @@ export default function HomePage() {
               </p>
               <p className="mb-10 font-body text-[14px] leading-[1.85] text-white-warm/60">
                 Working with a team of fifteen artisans in Ouagadougou, his
-                pieces have entered the collections of the Brooklyn Museum, Vitra
-                Design Museum, Denver Art Museum, and the Centre Pompidou Paris.
+                pieces have entered the collections of the V&A Museum, Centre Pompidou, Vitra Design Museum, Brooklyn Museum and Denver Art Museum.
                 He is represented internationally by Friedman Benda, New York.
               </p>
               <Link
