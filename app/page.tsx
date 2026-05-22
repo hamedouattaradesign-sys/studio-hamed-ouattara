@@ -165,6 +165,17 @@ function WorkCard({ work }: { work: (typeof works)[0] }) {
           {work.title}
         </h3>
         <p className="mt-1 font-body text-[11px] text-mid/60">{work.medium}</p>
+        <div className="mt-3 flex items-center justify-between">
+          <span className="font-body text-[11px] text-mid/50">{work.price}</span>
+          <a
+            href={work.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-gold px-4 py-1.5 font-body text-[10px] tracking-[0.18em] text-black transition-colors duration-200 hover:bg-yellow-600"
+          >
+            Acquire →
+          </a>
+        </div>
       </div>
     </article>
   );
