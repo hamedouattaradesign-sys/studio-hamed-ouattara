@@ -530,7 +530,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 text-center md:hidden">
-            
+            <a
               href="https://studiohamedouattara.com/blogs/studio-journal"
               target="_blank"
               rel="noopener noreferrer"
