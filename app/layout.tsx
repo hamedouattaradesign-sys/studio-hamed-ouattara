@@ -18,8 +18,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Studio Hamed Ouattara",
-  description: "Official website of Studio Hamed Ouattara",
+  title: "Hamed Ouattara — Multidisciplinary Artist & Designer | Friedman Benda",
+  description: "Official website of Hamed Ouattara, multidisciplinary artist and designer. Works in the permanent collections of the V&A Museum, Centre Pompidou, Vitra Design Museum, Brooklyn Museum and Denver Art Museum. Represented by Friedman Benda, New York.",
 };
 
 export default function RootLayout({
