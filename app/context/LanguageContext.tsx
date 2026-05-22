@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useState } from "react";
 
-export type Lang = "EN" | "FR" | "ZH";
+export type Lang = "EN" | "FR";
 
 export type Translations = {
   // ─── Nav ──────────────────────────────────────────────────────────────────
@@ -234,80 +234,6 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Envoyer",
     whereToFindUs:       "Où nous trouver",
     locationsTitle:      "Adresses",
-  },
-
-  ZH: {
-    // Nav
-    home:                "首页",
-    works:               "精选作品",
-    about:               "关于",
-    press:               "媒体",
-    contact:             "联系",
-    shop:                "商店",
-    // Hero
-    heroEyebrow:         "瓦加杜古 · 亚特兰大 · 世界",
-    heroRole:            "多学科艺术家与设计师 · 布基纳法索",
-    heroDesc:            "哈梅德·瓦塔拉在博博迪乌拉索工作，将废弃工业油桶转化为非洲未来主义雕塑家具——承载苏丹-萨赫勒建筑几何记忆的当代形式。每件作品由十五名当地工匠共同完成，融合祖传工艺与当代艺术。",
-    discoverWorks:       "探索作品",
-    collectionsLabel:    "永久收藏",
-    // Works section
-    portfolioLabel:      "作品集",
-    worksTitle:          "精选作品",
-    worksSubtitle:       "升级再造工业品作为文化形式",
-    viewAllWorks:        "查看全部作品 ↗",
-    acquire:             "购买",
-    // Exhibition
-    currentExhibition:   "当前展览",
-    learnMore:           "了解更多",
-    // About strip
-    biographyLabel:      "艺术家简介",
-    fullBio:             "完整简介 →",
-    // Press grid
-    recognitionLabel:    "荣誉认可",
-    pressAndInstitutions: "媒体与机构",
-    // Works page
-    worksPageEyebrow:    "哈梅德·瓦塔拉工作室 · 作品",
-    worksPageCount:      "19件作品 · 3个系列",
-    bolibanaLabel:       "博利巴纳系列",
-    bolibanaDesc:        "瓦塔拉最具代表性的系列——由回收油桶钢板手工制作的雕塑柜。2023年在纽约弗里德曼·本达画廊展出。",
-    furnitureLabel:      "家具与雕塑",
-    furnitureDesc:       "室内功能雕塑——由废弃油桶和回收钢材制成的椅子、柜子和物件。",
-    canvasLabel:         "布面作品",
-    canvasDesc:          "大幅绘画，探索非洲未来主义、城市记忆与萨赫勒象征几何的交汇。",
-    enquiriesLabel:      "咨询",
-    enquiriesDesc:       "关于收藏、机构借展或工作室参观，请与我们联系。",
-    contactStudio:       "联系工作室",
-    // About page
-    biographySectionLabel: "艺术家",
-    biographyTitle:      "艺术家与其实践",
-    permanentCollections: "永久收藏",
-    chronologyLabel:     "年表",
-    timelineTitle:       "重要里程碑",
-    atelierLabel:        "工作室",
-    studioTitle:         "SHO工作室 — 瓦加杜古",
-    futureVisionLabel:   "未来愿景",
-    discoverVision:      "探索愿景 ↗",
-    // Press page
-    pressTitleMain:      "媒体与",
-    pressTitleItalic:    "认可",
-    pressPageDesc:       "出版物、机构收藏、展览与奖项——跨越二十年植根于布基纳法索瓦加杜古的国际认可记录。",
-    showingLabel:        "显示",
-    records:             "条记录",
-    mediaResourcesLabel: "媒体资源",
-    pressKitMain:        "新闻资料包与",
-    pressKitItalic:      "媒体素材",
-    readMore:            "阅读更多 ↗",
-    // Contact page
-    contactTitleMain:    "联系",
-    contactTitleItalic:  "我们",
-    contactDesc:         "关于收藏咨询、机构合作、媒体请求或任何关于作品的问题——工作室团队可从瓦加杜古和亚特兰大联系。",
-    responseTimeLabel:   "回复时间",
-    responseTimeDesc:    "我们在48小时内回复所有咨询。",
-    formTitleMain:       "开启一段",
-    formTitleItalic:     "对话",
-    sendMessage:         "发送",
-    whereToFindUs:       "如何找到我们",
-    locationsTitle:      "地址",
   },
 };
 

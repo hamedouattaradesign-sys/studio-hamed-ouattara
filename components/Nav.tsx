@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { useLanguage, type Lang } from "@/app/context/LanguageContext";
 
-const langs = ["EN", "FR", "ZH"] as const;
+const langs = ["EN", "FR"] as const;
 
 export default function Nav() {
   const pathname          = usePathname();
