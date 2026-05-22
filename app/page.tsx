@@ -479,7 +479,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 className="hidden md:inline-flex items-center gap-2 border-b border-gold/25 pb-px font-body text-[11px] tracking-[0.22em] text-gold uppercase transition-colors duration-200 hover:border-gold"
               >
-                All articles ↗
+                All articles →
               </a>
             </div>
           </Reveal>
@@ -522,7 +522,7 @@ export default function HomePage() {
                     {excerpt}
                   </p>
                   <span className="font-body text-[10px] tracking-[0.22em] text-gold uppercase">
-                    Read more ↗
+                    Read more →
                   </span>
                 </a>
               </Reveal>
@@ -536,7 +536,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="font-body text-[11px] tracking-[0.22em] text-gold uppercase"
             >
-              All articles ↗
+              All articles →
             </a>
           </div>
         </div>
