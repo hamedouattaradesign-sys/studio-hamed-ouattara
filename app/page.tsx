@@ -490,19 +490,19 @@ export default function HomePage() {
                 category: "PROCESS",
                 title: "Recycling, Reinventing, Radiating",
                 excerpt: "How Studio SHO transforms discarded oil drums into sculptural furniture rooted in Sahelian architectural memory.",
-                href: "https://studiohamedouattara.com/blogs/studio-journal/hamed-ouattara-sho-recycling-reinventing-radiating",
+                href: "https://studiohamedouattara.com/blogs/studio-insights/blogs-studio-journal-the-barrel-does-not-lie",
               },
               {
                 category: "TERRITOIRE",
                 title: "A living space between Ouagadougou and Atlanta",
                 excerpt: "On the meaning of working from Burkina Faso and why geography is never neutral in contemporary art.",
-                href: "https://studiohamedouattara.com/blogs/studio-journal/a-living-space-where-i-connect-material-memory-and-the-future-between-ouagadougou-and-atlanta",
+                href: "https://studiohamedouattara.com/blogs/studio-insights/a-living-space-where-i-connect-material-memory-and-the-future-between-ouagadougou-and-atlanta",
               },
               {
                 category: "REGARD",
                 title: "The Origins and Meaning of Design",
                 excerpt: "Design is not decoration. It is the materialisation of a way of seeing the world and of choosing which world to build.",
-                href: "https://studiohamedouattara.com/blogs/studio-journal/the-origins-and-meaning-of-design",
+                href: "https://studiohamedouattara.com/blogs/studio-insights/on-paintings-why-i-paint-alongside-the-steel",
               },
             ].map(({ category, title, excerpt, href }, i) => (
               <Reveal key={title} delay={i * 80}>
