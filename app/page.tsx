@@ -460,7 +460,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ════════════════════════════════════════ STUDIO JOURNAL */}
+      {/* STUDIO JOURNAL */}
       <section className="bg-black py-24 px-6 md:px-16">
         <div className="mx-auto max-w-6xl">
           <Reveal>
@@ -479,7 +479,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 className="hidden md:inline-flex items-center gap-2 border-b border-gold/25 pb-px font-body text-[11px] tracking-[0.22em] text-gold uppercase transition-colors duration-200 hover:border-gold"
               >
-                All articles →
+                All articles
               </a>
             </div>
           </Reveal>
@@ -495,18 +495,18 @@ export default function HomePage() {
               {
                 category: "TERRITOIRE",
                 title: "A living space between Ouagadougou and Atlanta",
-                excerpt: "On the meaning of working from Burkina Faso — and why geography is never neutral in contemporary art.",
+                excerpt: "On the meaning of working from Burkina Faso and why geography is never neutral in contemporary art.",
                 href: "https://studiohamedouattara.com/blogs/studio-journal/a-living-space-where-i-connect-material-memory-and-the-future-between-ouagadougou-and-atlanta",
               },
               {
                 category: "REGARD",
                 title: "The Origins and Meaning of Design",
-                excerpt: "Design is not decoration. It is the materialisation of a way of seeing the world — and of choosing which world to build.",
+                excerpt: "Design is not decoration. It is the materialisation of a way of seeing the world and of choosing which world to build.",
                 href: "https://studiohamedouattara.com/blogs/studio-journal/the-origins-and-meaning-of-design",
               },
             ].map(({ category, title, excerpt, href }, i) => (
               <Reveal key={title} delay={i * 80}>
-                
+                <a
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -522,7 +522,7 @@ export default function HomePage() {
                     {excerpt}
                   </p>
                   <span className="font-body text-[10px] tracking-[0.22em] text-gold uppercase">
-                    Read more →
+                    Read more
                   </span>
                 </a>
               </Reveal>
@@ -536,7 +536,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="font-body text-[11px] tracking-[0.22em] text-gold uppercase"
             >
-              All articles →
+              All articles
             </a>
           </div>
         </div>
