@@ -109,7 +109,7 @@ const items: PressItem[] = [
     location:    "New York, USA",
     title:       "Permanent Collection Acquisition",
     description: "The Brooklyn Museum acquired a major work by Ouattara for its permanent collection (Accession No. 2023.66), marking one of the first acquisitions of West African design in the museum's contemporary holdings.",
-    href:        "https://www.brooklynmuseum.org/exhibitions/breaking_the_mold",
+    href:        "https://www.brooklynmuseum.org/nl-NL/objects/225771",
   },
   {
     category:    "Institutions",
@@ -127,8 +127,8 @@ const items: PressItem[] = [
     year:        "2023",
     source:      "Art Daily",
     location:    "International",
-    title:       "Hamed Ouattara: Turning Oil Drums into Cultural Memory",
-    description: "A feature on Ouattara's practice and the forthcoming COME BACK exhibition at the Musée National du Burkina Faso, tracing his method of material reclamation and its political dimensions.",
+    title:       "Multidisciplinary artist Hamed Ouattara now on view at Friedman Benda",
+    description: "A feature on Ouattara's inaugural New York solo exhibition at Friedman Benda Gallery, presenting the complete Bolibana series and tracing his method of material reclamation.",
     href:        "https://artdaily.com/news/162250/Multidisciplinary-artist-Hamed-Ouattara-now-on-view-at-Friedman-Benda",
   },
   {
@@ -146,7 +146,7 @@ const items: PressItem[] = [
     location:    "USA",
     title:       "Inside the Studio of Hamed Ouattara",
     description: "A studio visit to Ouagadougou examining the compagnonnage model, the in-house tool fabrication process, and the formal sources of the Bolibana cabinet series.",
-    href:        "https://design-milk.com",
+    href:        "https://design-milk.com/hamed-ouattaras-bolibana-reimagines-disposability-possibility/",
   },
   {
     category:    "Press",
@@ -164,7 +164,37 @@ const items: PressItem[] = [
     location:    "UK",
     title:       "Hamed Ouattara — Material as Manifesto",
     description: "A profile of Ouattara's practice for Creative Review, focusing on the relationship between material choice, geopolitical critique, and the aesthetics of reclamation.",
+  },,
+  {
+    category:    "Press",
+    year:        "2026",
+    source:      "Lefaso.net",
+    location:    "Burkina Faso",
+    title:       "Art et diaspora : L'exposition Come-Back s'ouvre au public a Ouagadougou",
+    description: "Coverage of the COME BACK exhibition opening at the Musee National du Burkina Faso, bringing together Ouattara and fellow Burkinabe artists in a landmark show under ministerial patronage.",
+    href:        "https://lefaso.net/spip.php?article145938",
   },
+  {
+    category:    "Press",
+    year:        "2023",
+    source:      "Architectural Digest",
+    location:    "International",
+    title:       "Forge Ahead: Burkinabe Artist Hamed Ouattara Upcycles an Unlikely Material to Spotlight Vernacular Traditions",
+    description: "Architectural Digest profiles Ouattara's practice, focusing on his transformation of industrial oil drums into furniture referencing Sudano-Sahelian architectural heritage.",
+    href:        "https://friedmanbenda.com/press/forge-ahead-burkinabe-artist-hamed-ouattara-upcycles-an-unlikely-material-to-spotlight-vernacular-traditions-architectural-digest",
+  },
+  {
+    category:    "Press",
+    year:        "2023",
+    source:      "Stir World",
+    location:    "International",
+    title:       "An exhibition in Togo amplifies the regional traditions and design voices of West Africa",
+    description: "Stir World features Ouattara's work alongside West African designers in an exhibition foregrounding regional craft traditions and contemporary design voices.",
+    href:        "https://stirworld.com/see-features-an-exhibition-in-togo-amplifies-the-regional-traditions-and-design-voices-of-west-africa",
+  }
+
+  // ── Exhibitions extra
+
 
   // ── Exhibitions ───────────────────────────────────────────────────────────
   {
@@ -174,7 +204,7 @@ const items: PressItem[] = [
     location:    "New York, USA",
     title:       "Bolibana — Solo Exhibition",
     description: "Ouattara's inaugural solo exhibition in New York, presenting the complete Bolibana series of sculptural cabinets to critical and institutional acclaim. Accompanied by a catalogue text by Glenn Adamson.",
-    href:        "https://friedmanbenda.com/artists/hamed-ouattara/",
+    href:        "https://friedmanbenda.com/exhibitions/hamed-ouattara-bolibana/",
   },
   {
     category:    "Exhibitions",
@@ -191,7 +221,7 @@ const items: PressItem[] = [
     location:    "Paris, France",
     title:       "AKAA Paris 2019",
     description: "Participation in the leading European fair dedicated to African contemporary art and design, with works from the Bolibana series and early furniture editions.",
-    href:        "https://www.akaa-paris.com",
+    href:        "https://paris-art.com/cheick-diallo-hamed-ouattara-carreau-du-temple-akaa-2019-also-known-as-africa/",
   },
   {
     category:    "Exhibitions",
@@ -200,7 +230,16 @@ const items: PressItem[] = [
     location:    "Basel, Switzerland",
     title:       "Design Miami / Basel 2015",
     description: "Ouattara's work presented at Design Miami / Basel, the world's most prominent fair for collectible design — an early moment of international validation for the studio's furniture practice.",
-    href:        "https://www.designmiami.com",
+    href:        "https://www.designindaba.com/articles/creative-work/southern-guild-design-miamibasel-2015",
+  },
+  {
+    category:    "Exhibitions",
+    year:        "2024",
+    source:      "Biennale de Dakar",
+    location:    "Dakar, Senegal",
+    title:       "Hamed Ouattara - Selection Design, Biennale de Dakar",
+    description: "Ouattara selected for the Design category of the Dakar Biennale 2024, representing Burkina Faso in one of Africa's most significant contemporary art and design platforms.",
+    href:        "https://biennaledakar.org/2024/06/26/hamed-ouattara-burkina-faso/",
   },
   {
     category:    "Exhibitions",

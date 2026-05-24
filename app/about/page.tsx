@@ -72,6 +72,7 @@ const timeline = [
   { year: "2023", event: "Acquisition, Denver Art Museum" },
   { year: "2023", event: "Acquisition, Brooklyn Museum (Acc. 2023.66)" },
   { year: "2023", event: "Bolibana — Friedman Benda Gallery, New York" },
+  { year: "2024", event: "Acquisition, Centre Pompidou, Paris" },
   { year: "2026", event: "COME BACK — Musée National du Burkina Faso, Ouagadougou" },
   { year: "2026", event: "Homo Faber — Fondazione Giorgio Cini, Venice" },
 ];
@@ -351,7 +352,7 @@ export default function AboutPage() {
             </div>
 
             <a
-              href="https://studiohamedouattara.com"
+              href="https://studiohamedouattara.com/pages/a-vision-born-from-the-heart-of-faso"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-10 inline-flex items-center border border-gold px-8 py-3 font-body text-[11px] tracking-[0.2em] text-gold transition-colors duration-200 hover:bg-gold hover:text-black"
