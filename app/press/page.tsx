@@ -86,12 +86,12 @@ const items: PressItem[] = [
   },
   {
     category:    "Institutions",
-    year:        "2022",
+    year:        "2024",
     source:      "Centre Pompidou",
     location:    "Paris, France",
     title:       "Permanent Collection Acquisition",
     description: "The Centre Pompidou acquired works by Ouattara for its permanent collection, one of the most significant recognitions in contemporary art and design.",
-    href:        "https://www.centrepompidou.fr",
+    href:        "https://www.centrepompidou.fr/fr/recherche/oeuvres?secteurCollection%5B%5D=Design&display=Grid",
   },
   {
     category:    "Institutions",
@@ -124,7 +124,7 @@ const items: PressItem[] = [
   // ── Press ─────────────────────────────────────────────────────────────────
   {
     category:    "Press",
-    year:        "2026",
+    year:        "2023",
     source:      "Art Daily",
     location:    "International",
     title:       "Hamed Ouattara: Turning Oil Drums into Cultural Memory",
