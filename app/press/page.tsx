@@ -164,7 +164,7 @@ const items: PressItem[] = [
     location:    "UK",
     title:       "Hamed Ouattara — Material as Manifesto",
     description: "A profile of Ouattara's practice for Creative Review, focusing on the relationship between material choice, geopolitical critique, and the aesthetics of reclamation.",
-  },,
+  },
   {
     category:    "Press",
     year:        "2026",
@@ -191,10 +191,7 @@ const items: PressItem[] = [
     title:       "An exhibition in Togo amplifies the regional traditions and design voices of West Africa",
     description: "Stir World features Ouattara's work alongside West African designers in an exhibition foregrounding regional craft traditions and contemporary design voices.",
     href:        "https://stirworld.com/see-features-an-exhibition-in-togo-amplifies-the-regional-traditions-and-design-voices-of-west-africa",
-  }
-
-  // ── Exhibitions extra
-
+  },
 
   // ── Exhibitions ───────────────────────────────────────────────────────────
   {
