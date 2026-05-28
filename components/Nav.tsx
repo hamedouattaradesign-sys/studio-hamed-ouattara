@@ -13,7 +13,6 @@ export default function Nav() {
   const { lang, setLang, t }    = useLanguage();
 
   const links = [
-    { label: t.home,    href: "/" },
     { label: t.works,   href: "/works" },
     { label: t.about,   href: "/about" },
     { label: t.press,   href: "/press" },

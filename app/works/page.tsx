@@ -7,34 +7,34 @@ import { useLanguage } from "@/app/context/LanguageContext";
 const CDN = "https://cdn.shopify.com/s/files/1/0713/7817/4110/files";
 
 const bolibana = [
-  { label: "Dioulassoba", sub: "Upcycled oil drums, powder-coated steel", src: `${CDN}/Ouattara_Dioulassoba_Dioula_s_Town_02_sm.jpg?v=1760744413`, href: "https://studiohamedouattara.com/products/dioulassoba-cabinet-bolibana-hamed-ouattara" },
-  { label: "Ancestor", sub: "Upcycled oil drums, steel", src: `${CDN}/Ouattara_Ancestors_01_sm.jpg?v=1760744317`, href: "https://studiohamedouattara.com/products/ancestor-cabinet-bolibana-hamed-ouattara" },
-  { label: "Budu", sub: "Upcycled oil drums, steel", src: `${CDN}/Ouattara_Budu_Ethnicity_01_sm.jpg?v=1760744247`, href: "https://studiohamedouattara.com/products/budu-cabinet-bolibana-hamed-ouattara" },
-  { label: "Balan", sub: "Reclaimed oil drum sheets, steel", src: `${CDN}/Ouattara_Balan_African_Piano_Balafon_01_sm.jpg?v=1760744169`, href: "https://studiohamedouattara.com/products/balan-statement-sideboard-bolibana-collection" },
-  { label: "Dugu", sub: "Reclaimed oil drum sheets, powder-coated steel", src: `${CDN}/6B82881B-822B-4F90-8A94-B5F5FF4CE85D.jpg?v=1760720105`, href: "https://studiohamedouattara.com/products/dugu-minimalist-cabinet-bolibana-collection" },
-  { label: "Jimena", sub: "Reclaimed oil drum sheets, steel frame", src: `${CDN}/JIMENA85X40X130cm.jpg?v=1760749763`, href: "https://studiohamedouattara.com/products/jimena-collectors-cabinet-bolibana-collection" },
+  { label: "Dioulassoba", sub: "Engine oil drums, sheet metal", dims: "182 × 154 × 50 cm · Éd. 5", src: `${CDN}/Ouattara_Dioulassoba_Dioula_s_Town_02_sm.jpg?v=1760744413`, href: "https://studiohamedouattara.com/products/dioulassoba-cabinet-bolibana-hamed-ouattara" },
+  { label: "Ancestor", sub: "Engine oil drums, steel", dims: "2022 · Homo Faber 2026", src: `${CDN}/Ouattara_Ancestors_01_sm.jpg?v=1760744317`, href: "https://studiohamedouattara.com/products/ancestor-cabinet-bolibana-hamed-ouattara" },
+  { label: "Budu", sub: "Engine oil drums, sheet metal", dims: "121 × 121 × 45 cm · Éd. 5", src: `${CDN}/Ouattara_Budu_Ethnicity_01_sm.jpg?v=1760744247`, href: "https://studiohamedouattara.com/products/budu-cabinet-bolibana-hamed-ouattara" },
+  { label: "Balan", sub: "Engine oil drums, sheet metal", dims: "90 × 150 × 45 cm · Éd. 5", src: `${CDN}/Ouattara_Balan_African_Piano_Balafon_01_sm.jpg?v=1760744169`, href: "https://studiohamedouattara.com/products/balan-sideboard-bolibana-hamed-ouattara" },
+  { label: "Dugu", sub: "Engine oil drums, sheet metal", dims: "140 × 110 × 40 cm · Éd. 5", src: `${CDN}/6B82881B-822B-4F90-8A94-B5F5FF4CE85D.jpg?v=1760720105`, href: "https://studiohamedouattara.com/products/dugu-cabinet-bolibana-hamed-ouattara" },
+  { label: "Jimena", sub: "Reclaimed oil drum sheets, steel frame", dims: "85 × 40 × 130 cm", src: `${CDN}/JIMENA85X40X130cm.jpg?v=1760749763`, href: "https://studiohamedouattara.com/products/jimena-cabinet-bolibana-hamed-ouattara" },
 ];
 
 const furniture = [
-  { label: "Mariama", sub: "Upcycled oil drums, steel, mixed media", src: `${CDN}/8DB5823B-6FAF-4395-AD85-E066082E3880.png?v=1766066910`, href: "https://studiohamedouattara.com/products/mariama-storage-cabinet" },
-  { label: "Cabinet Ouaga", sub: "Recycled oil drum steel", src: `${CDN}/31BA693E-28AB-4093-BE9B-A01003F2F9162.png?v=1773673655`, href: "https://studiohamedouattara.com/products/cabinet-ouaga" },
-  { label: "Luxe TV Console", sub: "Sculptural media console, recycled oil-drum steel", src: `${CDN}/2A1B931F-6941-4E0C-A1F9-36F89073948F_1.png?v=1766074819`, href: "https://studiohamedouattara.com/products/luxe-tv-sculptural-media-console" },
-  { label: "Dlani Rouge", sub: "Recycled oil barrel, red & yellow", src: `${CDN}/IMG_2647.jpg?v=1758174616`, href: "https://studiohamedouattara.com/products/dlani-recycled-oil-barrel-side-table-red-yellow" },
-  { label: "Dlani Bleu", sub: "Recycled oil barrel, blue & green", src: `${CDN}/IMG_2650.jpg?v=1758174701`, href: "https://studiohamedouattara.com/products/dlani-recycled-oil-barrel-side-table-blue-green" },
+  { label: "Cabinet Ouaga", sub: "Recycled oil drum steel", dims: "2023", src: "/images/cabinet-ouaga.png", href: "https://studiohamedouattara.com/products/cabinet-ouaga" },
+  { label: "Mariama", sub: "Upcycled oil drums, steel, mixed media", dims: "2022", src: "/images/mariama.png", href: "https://studiohamedouattara.com/products/mariama-storage-cabinet" },
+  { label: "Luxe TV Console", sub: "Recycled oil drum steel", dims: "2023", src: "/images/luxe-tv.png", href: "https://studiohamedouattara.com/products/luxe-tv-sculptural-storage-console-in-recycled-oil-drum-metal" },
+  { label: "Dlani Rouge", sub: "Recycled oil barrel, red & yellow", dims: "2022", src: "/images/dlani-rouge.png", href: "https://studiohamedouattara.com/products/dlani-upcycled-barrel-storage" },
+  { label: "Dlani Bleu", sub: "Recycled oil barrel, blue & green", dims: "2022", src: "/images/dlani-bleu.png", href: "https://studiohamedouattara.com/products/dlani" },
 ];
 
 const canvas = [
-  { label: "Urban Rituals", sub: "Mixed media on canvas", src: `${CDN}/cohesion150x150cm.jpg?v=1757569370`, href: "https://studiohamedouattara.com/products/urban-rituals" },
-  { label: "Flame of the Ancestors", sub: "Original canvas", src: `${CDN}/IMG_2070.png?v=1760056115`, href: "https://studiohamedouattara.com/products/flame-of-the-ancestors" },
-  { label: "Ghost Archive", sub: "Original canvas", src: `${CDN}/IMG_9586.jpg?v=1757387018`, href: "https://studiohamedouattara.com/products/ghost-archive" },
-  { label: "Sacred Patterns", sub: "Original canvas", src: `${CDN}/100x100cm.jpg?v=1757386320`, href: "https://studiohamedouattara.com/products/sacred-patterns" },
-  { label: "Bobo Dioulasso", sub: "Original canvas", src: `${CDN}/BOBO60X45IN.jpg?v=1757385183`, href: "https://studiohamedouattara.com/products/bobo-dioulasso" },
-  { label: "Backwards Future", sub: "Canvas folding & collage original", src: `${CDN}/IMG_2236_SnapseedCopy.jpg?v=1757294966`, href: "https://studiohamedouattara.com/products/backwards-future" },
-  { label: "Council of Faces", sub: "Original canvas", src: `${CDN}/35x70inc.jpg?v=1757292317`, href: "https://studiohamedouattara.com/products/council-of-faces" },
-  { label: "Whispers from the Sky", sub: "Original acrylic on canvas", src: `${CDN}/IMG_2205_SnapseedCopy.jpg?v=1757865366`, href: "https://studiohamedouattara.com/products/whispers-from-the-sky" },
+  { label: "Urban Rituals", sub: "Mixed media on canvas", dims: "150 × 150 cm · 2022", src: `${CDN}/cohesion150x150cm.jpg?v=1757569370`, href: "https://studiohamedouattara.com/products/urban-rituals" },
+  { label: "Flame of the Ancestors", sub: "Original canvas", dims: "2022", src: `${CDN}/IMG_2070.png?v=1760056115`, href: "https://studiohamedouattara.com/products/flame-of-the-ancestors" },
+  { label: "Ghost Archive", sub: "Original canvas", dims: "2022", src: `${CDN}/IMG_9586.jpg?v=1757387018`, href: "https://studiohamedouattara.com/products/ghost-archive" },
+  { label: "Sacred Patterns", sub: "Original canvas", dims: "100 × 100 cm", src: `${CDN}/100x100cm.jpg?v=1757386320`, href: "https://studiohamedouattara.com/products/sacred-patterns" },
+  { label: "Bobo Dioulasso", sub: "Original canvas", dims: "60 × 45 in", src: `${CDN}/BOBO60X45IN.jpg?v=1757385183`, href: "https://studiohamedouattara.com/products/bobo-dioulasso" },
+  { label: "Backwards Future", sub: "Canvas folding & collage", dims: "2022", src: `${CDN}/IMG_2236_SnapseedCopy.jpg?v=1757294966`, href: "https://studiohamedouattara.com/products/backwards-future" },
+  { label: "Council of Faces", sub: "Original canvas", dims: "35 × 70 in", src: `${CDN}/35x70inc.jpg?v=1757292317`, href: "https://studiohamedouattara.com/products/council-of-faces" },
+  { label: "Whispers from the Sky", sub: "Original acrylic on canvas", dims: "2022", src: `${CDN}/IMG_2205_SnapseedCopy.jpg?v=1757865366`, href: "https://studiohamedouattara.com/products/whispers-from-the-sky" },
 ];
 
-type Item = { label: string; sub: string; src: string; href: string };
+type Item = { label: string; sub: string; dims: string; src: string; href: string };
 
 function Carousel({ items }: { items: Item[] }) {
   const trackRef = useRef<HTMLDivElement>(null);
@@ -70,20 +70,21 @@ function Carousel({ items }: { items: Item[] }) {
         onMouseLeave={onMouseLeave}
         onMouseMove={onMouseMove}
       >
-        {items.map(({ label, sub, src, href }) => (
-          <div key={label} className="flex-none" style={{ scrollSnapAlign: "start" }}>
+        {items.map(({ label, sub, dims, src, href }) => (
+          <div key={label} className="flex-none" style={{ scrollSnapAlign: "start", width: 264 }}>
             <a href={href} target="_blank" rel="noopener noreferrer">
-              <div className="relative bg-[#e8e2d8] overflow-hidden" style={{ width: 264, height: 360 }}>
+              <div className="relative bg-[#e8e2d8] overflow-hidden" style={{ width: 264, aspectRatio: "4/5", height: "auto" }}>
                 <img
                   src={src}
                   alt={label}
-                  className="w-full h-full object-contain p-3 transition-transform duration-500 hover:scale-[1.03]"
+                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.03]"
                   onError={(e) => { (e.target as HTMLImageElement).style.opacity = "0.2"; }}
                 />
-                <span className="absolute bottom-2 left-3 text-[9px] tracking-[.1em] uppercase text-[#7a736b]">{label}</span>
               </div>
               <div className="mt-3 px-0.5">
-                <p className="text-[11px] text-[#7a736b] mt-1">{sub}</p>
+                <p style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 14, color: "#1a1a1a", lineHeight: 1.3 }}>{label}</p>
+                <p className="font-sans mt-1" style={{ fontSize: 11, color: "#7a736b" }}>{sub}</p>
+                <p className="font-sans mt-0.5" style={{ fontSize: 10, color: "#B8860B" }}>{dims}</p>
               </div>
             </a>
           </div>

@@ -16,9 +16,9 @@ export default function AboutPage() {
   return (
     <>
       {/* PORTRAIT + STATEMENT */}
-      <section className="mt-[72px] grid grid-cols-1 md:grid-cols-2 border-b border-[#d4c9bb]" style={{ minHeight: "60vh" }}>
-        <div className="flex items-center justify-center" style={{ background: "#ddd7cc", minHeight: 480 }}>
-          <span className="text-[9px] tracking-[.12em] uppercase text-[#7a736b] text-center px-6">PORTRAIT — REMPLACER PAR VOTRE PHOTO</span>
+      <section className="mt-[72px] grid grid-cols-1 md:grid-cols-2 border-b border-[#d4c9bb]" style={{ minHeight: 0 }}>
+        <div className="overflow-hidden" style={{ minHeight: 0, maxHeight: "100vh" }}>
+          <img src="/images/portrait.jpg" alt="Hamed Ouattara" style={{ width: "100%", height: "100%", maxHeight: "100vh", objectFit: "cover", objectPosition: "center top" }} />
         </div>
         <div className="flex flex-col justify-center px-16 py-20 border-t md:border-t-0 md:border-l border-[#d4c9bb]" style={{ background: "#F5F0E8" }}>
           <span className="text-[10px] tracking-[.16em] uppercase text-[#B8860B] mb-7 font-sans">Statement</span>

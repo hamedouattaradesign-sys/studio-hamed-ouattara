@@ -91,7 +91,7 @@ const T: Record<Lang, Translations> = {
   EN: {
     // Nav
     home:                "Home",
-    works:               "Selected Works",
+    works:               "Artwork",
     about:               "About",
     press:               "Press",
     contact:             "Contact",
