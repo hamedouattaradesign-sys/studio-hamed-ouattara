@@ -13,6 +13,7 @@ export default function Nav() {
   const { lang, setLang, t }    = useLanguage();
 
   const links = [
+    { label: t.home,    href: "/" },
     { label: t.works,   href: "/works" },
     { label: t.about,   href: "/about" },
     { label: t.press,   href: "/press" },
@@ -20,7 +21,7 @@ export default function Nav() {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-gold bg-white-warm/80 backdrop-blur-md">
+    <header className="fixed top-8 left-0 right-0 z-50 border-b border-gold bg-white-warm/80 backdrop-blur-md">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
         {/* Logo */}

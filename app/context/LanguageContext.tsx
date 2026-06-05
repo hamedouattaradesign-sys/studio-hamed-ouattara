@@ -85,6 +85,13 @@ export type Translations = {
   sendMessage:         string;
   whereToFindUs:       string;
   locationsTitle:      string;
+
+  // ─── Store unavailable banner ──────────────────────────────────────────────
+  storeUnavailable:    string;
+  contactForAcquisitions: string;
+  enquireAbout:        string;
+  acquireWork:         string;
+  acquireDesc:         string;
 };
 
 const T: Record<Lang, Translations> = {
@@ -160,6 +167,12 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Send Message",
     whereToFindUs:       "Where to find us",
     locationsTitle:      "Locations",
+    // Store unavailable banner
+    storeUnavailable:    "Online store temporarily unavailable.",
+    contactForAcquisitions: "Contact the studio directly for acquisitions.",
+    enquireAbout:        "Enquire about this work",
+    acquireWork:         "Acquire a Work",
+    acquireDesc:         "For acquisition inquiries, contact the studio directly by email or WhatsApp.",
   },
 
   FR: {
@@ -234,6 +247,12 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Envoyer",
     whereToFindUs:       "Où nous trouver",
     locationsTitle:      "Adresses",
+    // Store unavailable banner
+    storeUnavailable:    "Boutique en ligne temporairement indisponible.",
+    contactForAcquisitions: "Contactez le studio directement pour les acquisitions.",
+    enquireAbout:        "Demande sur cette oeuvre",
+    acquireWork:         "Acquérir une Oeuvre",
+    acquireDesc:         "Pour toute demande d'acquisition, contactez le studio par email ou WhatsApp.",
   },
 };
 

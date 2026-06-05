@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
+import StoreBanner from "@/app/components/StoreBanner";
+import Footer from "@/app/components/Footer";
 import { LanguageProvider } from "@/app/context/LanguageContext";
 
 const playfair = Playfair_Display({
@@ -34,8 +36,10 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <LanguageProvider>
+          <StoreBanner />
           <Nav />
-          {children}
+          <div className="pt-8">{children}</div>
+          <Footer />
         </LanguageProvider>
       </body>
     </html>

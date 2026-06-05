@@ -72,7 +72,7 @@ function Carousel({ items }: { items: Item[] }) {
       >
         {items.map(({ label, sub, dims, src, href }) => (
           <div key={label} className="flex-none" style={{ scrollSnapAlign: "start", width: 264 }}>
-            <a href={href} target="_blank" rel="noopener noreferrer">
+            <a href={`mailto:studiohamedouattarabf@gmail.com?subject=Acquisition Enquiry — ${label}&body=Hello, I am interested in acquiring ${label}. Please send me more information.`}>
               <div className="relative bg-[#e8e2d8] overflow-hidden" style={{ width: 264, aspectRatio: "4/5", height: "auto" }}>
                 <img
                   src={src}
@@ -100,7 +100,7 @@ function SeriesBlock({ id, name, items }: { id: string; name: string; items: Ite
     <section id={id} className="px-[60px] py-[80px] border-b border-[#d4c9bb] max-md:px-8 max-md:py-16 max-sm:px-5" style={{ background: "#ffffff" }}>
       <div className="flex items-baseline justify-between mb-10 max-md:flex-col max-md:gap-3">
         <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(36px, 5.5vw, 88px)", fontWeight: 400, letterSpacing: ".05em", textTransform: "uppercase", color: "#1a1a1a", lineHeight: 1 }}>{name}</h2>
-        <a href="https://studiohamedouattara.com" target="_blank" rel="noopener noreferrer" className="text-[10px] tracking-[.14em] uppercase text-[#7a736b] border-b border-[#d4c9bb] pb-px hover:text-[#B8860B] hover:border-[#B8860B] whitespace-nowrap">View All Series →</a>
+        <a href="/contact" className="text-[10px] tracking-[.14em] uppercase text-[#7a736b] border-b border-[#d4c9bb] pb-px hover:text-[#B8860B] hover:border-[#B8860B] whitespace-nowrap">View All Series →</a>
       </div>
       <Carousel items={items} />
     </section>
@@ -122,15 +122,6 @@ export default function WorksPage() {
         <SeriesBlock id="furniture" name="Furniture & Sculptures" items={furniture} />
         <SeriesBlock id="canvas" name="Works on Canvas" items={canvas} />
       </main>
-
-      <footer className="flex items-center justify-between flex-wrap gap-4 px-[60px] py-10 border-t border-[#d4c9bb] max-md:px-8 max-sm:px-5" style={{ background: "#ffffff" }}>
-        <p className="text-[11px] tracking-[.06em] uppercase text-[#7a736b]">© 2026 Hamed Ouattara. Tous droits réservés.</p>
-        <ul className="flex gap-6 list-none">
-          {[{ label: "À propos", href: "/about" }, { label: "Presse", href: "/press" }, { label: "Contact", href: "/contact" }].map(({ label, href }) => (
-            <li key={label}><Link href={href} className="text-[11px] tracking-[.06em] uppercase text-[#7a736b] hover:text-[#B8860B]">{label}</Link></li>
-          ))}
-        </ul>
-      </footer>
     </>
   );
 }

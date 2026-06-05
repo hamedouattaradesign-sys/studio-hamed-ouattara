@@ -68,14 +68,6 @@ export default function AboutPage() {
       </section>
 
       {/* FOOTER */}
-      <footer className="flex items-center justify-between flex-wrap gap-4 px-[60px] py-10 border-t border-[#d4c9bb] max-md:px-8 max-sm:px-5" style={{ background: "#F5F0E8" }}>
-        <p className="text-[11px] tracking-[.06em] uppercase text-[#7a736b]">© 2026 Hamed Ouattara. Tous droits réservés.</p>
-        <ul className="flex gap-6 list-none">
-          {[{ label: "Expositions", href: "/exhibitions" }, { label: "Presse", href: "/press" }, { label: "Contact", href: "/contact" }].map(({ label, href }) => (
-            <li key={label}><Link href={href} className="text-[11px] tracking-[.06em] uppercase text-[#7a736b] hover:text-[#B8860B]">{label}</Link></li>
-          ))}
-        </ul>
-      </footer>
     </>
   );
 }

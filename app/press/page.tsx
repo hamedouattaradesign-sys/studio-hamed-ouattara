@@ -171,37 +171,6 @@ export default function PressPage() {
       </main>
 
       {/* FOOTER */}
-      <footer
-        className="flex items-center justify-between flex-wrap gap-4 px-[60px] py-10 max-md:px-8 max-sm:px-5"
-        style={{
-          background: "#000000",
-          borderTop: "1px solid rgba(255,255,255,.12)",
-        }}
-      >
-        <p
-          className="font-sans text-[11px] tracking-[.06em] uppercase"
-          style={{ color: "rgba(255,255,255,.45)" }}
-        >
-          © 2026 Hamed Ouattara. Tous droits réservés.
-        </p>
-        <ul className="flex gap-6 list-none">
-          {[
-            { label: "À propos", href: "/about" },
-            { label: "Expositions", href: "/exhibitions" },
-            { label: "Contact", href: "/contact" },
-          ].map(({ label, href }) => (
-            <li key={label}>
-              <Link
-                href={href}
-                className="font-sans text-[11px] tracking-[.06em] uppercase transition-colors hover:text-white"
-                style={{ color: "rgba(255,255,255,.45)" }}
-              >
-                {label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </footer>
     </>
   );
 }
