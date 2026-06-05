@@ -17,21 +17,9 @@ const exhibitions = [
   },
   {
     year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {
-    year: "2026",
     location: "Ouagadougou, Burkina Faso",
     title: "Come Back",
     venue: "Musée National du Burkina Faso",
-  },
-  {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
   },
   {
     year: "2023",
@@ -48,13 +36,7 @@ export default function ExhibitionsPage() {
     <>
       <div style={{ height: 72 }} />
 
-      {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {/* PAGE TITLE */}
+      {/* PAGE TITLE */}
       <header
         className="px-[60px] pb-6 border-b border-[#d4c9bb] max-md:px-8 max-sm:px-5"
         style={{ background: "#F5F0E8" }}
@@ -75,24 +57,12 @@ export default function ExhibitionsPage() {
       </header>
 
       <main style={{ background: "#F5F0E8" }}>
-        {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {years.map((year) => (
+        {years.map((year) => (
           <div
             key={year}
             className="px-[60px] border-b border-[#d4c9bb] max-md:px-8 max-sm:px-5"
           >
-            {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {/* Ghost year */}
+            {/* Ghost year */}
             <div
               aria-hidden
               style={{
@@ -106,29 +76,11 @@ export default function ExhibitionsPage() {
                 userSelect: "none",
               }}
             >
-              {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {year}
+              {year}
             </div>
 
-            {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {/* Rows */}
-            {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {exhibitions
+            {/* Rows */}
+            {exhibitions
               .filter((e) => e.year === year)
               .map(({ title, location, venue }) => (
                 <article
@@ -152,13 +104,7 @@ export default function ExhibitionsPage() {
                       paddingTop: 4,
                     }}
                   >
-                    {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {year}
+                    {year}
                   </div>
 
                   <div>
@@ -171,13 +117,7 @@ export default function ExhibitionsPage() {
                         color: "#B8860B",
                       }}
                     >
-                      {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {location}
+                      {location}
                     </p>
                     <h2
                       style={{
@@ -189,13 +129,7 @@ export default function ExhibitionsPage() {
                         color: "#1a1a1a",
                       }}
                     >
-                      {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {title}
+                      {title}
                     </h2>
                     <p
                       className="mt-2 font-sans"
@@ -205,31 +139,13 @@ export default function ExhibitionsPage() {
                         color: "#7a736b",
                       }}
                     >
-                      {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {venue}
+                      {venue}
                     </p>
                   </div>
 
-                  {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {/* Thumbnail slots */}
+                  {/* Thumbnail slots */}
                   <div className="flex gap-1.5 flex-shrink-0 max-md:hidden">
-                    {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {[1, 2, 3, 4].map((n) => (
+                    {[1, 2, 3, 4].map((n) => (
                       <div
                         key={n}
                         style={{
@@ -261,13 +177,45 @@ export default function ExhibitionsPage() {
         ))}
       </main>
 
-      {
-    year: "2026",
-    location: "Abidjan, Côte d'Ivoire",
-    title: "Bushman Café — Designers Burkinabè",
-    venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
-  },
-  {/* FOOTER */}
+      {/* FOOTER */}
+      <footer
+        className="flex items-center justify-between flex-wrap gap-4 px-[60px] py-10 border-t border-[#d4c9bb] max-md:px-8 max-sm:px-5"
+        style={{ background: "#F5F0E8" }}
+      >
+        <p
+          className="font-sans"
+          style={{
+            fontSize: 11,
+            letterSpacing: ".06em",
+            textTransform: "uppercase",
+            color: "#7a736b",
+          }}
+        >
+          © 2026 Hamed Ouattara. Tous droits réservés.
+        </p>
+        <ul className="flex gap-6 list-none">
+          {[
+            { label: "À propos", href: "/about" },
+            { label: "Presse", href: "/press" },
+            { label: "Contact", href: "/contact" },
+          ].map(({ label, href }) => (
+            <li key={label}>
+              <Link
+                href={href}
+                className="font-sans hover:text-[#B8860B]"
+                style={{
+                  fontSize: 11,
+                  letterSpacing: ".06em",
+                  textTransform: "uppercase",
+                  color: "#7a736b",
+                }}
+              >
+                {label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </footer>
     </>
   );
 }
