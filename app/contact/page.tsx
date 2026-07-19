@@ -131,7 +131,7 @@ export default function ContactPage() {
           <div>
             <span className="text-[10px] tracking-[.18em] uppercase text-[#B8860B] mb-4 block font-sans">Acquisitions</span>
             <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(28px, 4vw, 56px)", fontWeight: 300, color: "#ffffff", lineHeight: 1.1 }}>Acquire a Work</h2>
-            <p className="mt-4 text-[13px] text-[#a09a90] max-w-md leading-relaxed">The commercial store is temporarily unavailable. Contact the studio directly for acquisition inquiries, pricing, and availability.</p>
+            <p className="mt-4 text-[13px] text-[#a09a90] max-w-md leading-relaxed">Browse the collection online or contact the studio directly for acquisition inquiries, pricing, and availability.</p>
           </div>
           <div className="flex flex-col gap-4">
             <a href="mailto:studiohamedouattarabf@gmail.com?subject=Acquisition Enquiry" className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[.2em] uppercase font-sans text-black transition-colors hover:opacity-90" style={{ background: "#B8860B" }}>Email the Studio</a>
