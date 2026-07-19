@@ -85,13 +85,32 @@ export type Translations = {
   sendMessage:         string;
   whereToFindUs:       string;
   locationsTitle:      string;
+  previous:            string;
+  next:                string;
+  viewAllSeries:       string;
+  allRightsReserved:   string;
+  emailStudio:         string;
+  whatsappOptional:    string;
+  acquisitionsLabel:   string;
+  browseCollection:    string;
 
-  // ─── Store unavailable banner ──────────────────────────────────────────────
-  storeUnavailable:    string;
-  contactForAcquisitions: string;
   enquireAbout:        string;
   acquireWork:         string;
   acquireDesc:         string;
+
+  // ─── About page (contenu) ──────────────────────────────────────────────────
+  statementLabel:      string;
+  aboutQuote:          string;
+  aboutBio1:           string;
+  aboutBio2:           string;
+  aboutBio3:           string;
+  collectionsSectionLabel: string;
+  worksInCollections:  string;
+  cityLondon:          string;
+  cityParis:           string;
+  cityWeil:            string;
+  cityNewYork:         string;
+  cityDenver:          string;
 };
 
 const T: Record<Lang, Translations> = {
@@ -167,12 +186,30 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Send Message",
     whereToFindUs:       "Where to find us",
     locationsTitle:      "Locations",
-    // Store unavailable banner
-    storeUnavailable:    "Online store temporarily unavailable.",
-    contactForAcquisitions: "Contact the studio directly for acquisitions.",
+    previous:            "Previous",
+    next:                "Next",
+    viewAllSeries:       "View All Series →",
+    allRightsReserved:   "All rights reserved.",
+    emailStudio:         "Email the Studio",
+    whatsappOptional:    "WhatsApp (optional)",
+    acquisitionsLabel:   "Acquisitions",
+    browseCollection:    "Browse the collection online or contact the studio by email for acquisition inquiries, pricing, and availability.",
     enquireAbout:        "Enquire about this work",
     acquireWork:         "Acquire a Work",
-    acquireDesc:         "For acquisition inquiries, contact the studio directly by email or WhatsApp.",
+    acquireDesc:         "For acquisition inquiries, email the studio — we respond within 48 hours. WhatsApp is available if needed.",
+    // About page (contenu)
+    statementLabel:      "Statement",
+    aboutQuote:          "Transforming industrial matter into cultural memory.",
+    aboutBio1:           "Hamed Ouattara is a Burkinabè artist and designer whose practice transforms reclaimed industrial oil drums into furniture and sculpture. His work explores the porous boundary between functional object and work of art, between African craft heritage and the contemporary language of design.",
+    aboutBio2:           "His pieces have been exhibited at the Fondazione Giorgio Cini in Venice, at Friedman Benda Gallery in New York, and in numerous institutions across Africa and Europe. His works are part of the permanent collections of the Victoria and Albert Museum in London, the Centre Pompidou in Paris, the Vitra Design Museum, the Brooklyn Museum and the Denver Art Museum.",
+    aboutBio3:           "Born in Burkina Faso, Ouattara works between Ouagadougou and the world's cultural capitals, bringing a singular perspective on the value of ordinary materials and their capacity to become carriers of collective memory.",
+    collectionsSectionLabel: "Collections",
+    worksInCollections:  "Works in Collections",
+    cityLondon:          "London, United Kingdom",
+    cityParis:           "Paris, France",
+    cityWeil:            "Weil am Rhein, Germany",
+    cityNewYork:         "New York, USA",
+    cityDenver:          "Denver, USA",
   },
 
   FR: {
@@ -247,12 +284,30 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Envoyer",
     whereToFindUs:       "Où nous trouver",
     locationsTitle:      "Adresses",
-    // Store unavailable banner
-    storeUnavailable:    "Boutique en ligne temporairement indisponible.",
-    contactForAcquisitions: "Contactez le studio directement pour les acquisitions.",
+    previous:            "Précédent",
+    next:                "Suivant",
+    viewAllSeries:       "Toutes les séries →",
+    allRightsReserved:   "Tous droits réservés.",
+    emailStudio:         "Écrire au studio",
+    whatsappOptional:    "WhatsApp (optionnel)",
+    acquisitionsLabel:   "Acquisitions",
+    browseCollection:    "Parcourez la collection en ligne ou contactez le studio par email pour les acquisitions, tarifs et disponibilités.",
     enquireAbout:        "Demande sur cette oeuvre",
     acquireWork:         "Acquérir une Oeuvre",
-    acquireDesc:         "Pour toute demande d'acquisition, contactez le studio par email ou WhatsApp.",
+    acquireDesc:         "Pour toute demande d'acquisition, écrivez au studio par email — réponse sous 48 h. WhatsApp disponible si besoin.",
+    // About page (contenu)
+    statementLabel:      "Déclaration",
+    aboutQuote:          "Transformer la matière industrielle en mémoire culturelle.",
+    aboutBio1:           "Hamed Ouattara est un artiste designer burkinabè dont la pratique transforme des fûts industriels recyclés en mobilier et en sculpture. Son travail explore la frontière poreuse entre objet utilitaire et œuvre d'art, entre héritage artisanal africain et langage contemporain du design.",
+    aboutBio2:           "Ses pièces ont été exposées à la Fondation Giorgio Cini à Venise, à la galerie Friedman Benda à New York, et dans de nombreuses institutions à travers l'Afrique et l'Europe. Ses œuvres font partie des collections permanentes du Victoria and Albert Museum de Londres, du Centre Pompidou de Paris, du Vitra Design Museum, du Brooklyn Museum et du Denver Art Museum.",
+    aboutBio3:           "Né au Burkina Faso, Ouattara travaille entre Ouagadougou et les capitales culturelles mondiales, portant un regard singulier sur la valeur des matériaux ordinaires et leur capacité à devenir porteurs de mémoire collective.",
+    collectionsSectionLabel: "Collections",
+    worksInCollections:  "Œuvres en collections",
+    cityLondon:          "Londres, Royaume-Uni",
+    cityParis:           "Paris, France",
+    cityWeil:            "Weil am Rhein, Allemagne",
+    cityNewYork:         "New York, États-Unis",
+    cityDenver:          "Denver, États-Unis",
   },
 };
 

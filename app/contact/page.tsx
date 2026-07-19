@@ -43,6 +43,7 @@ export default function ContactPage() {
                 Burkina Faso
               </p>
               <p className="mt-3 text-[13px] text-[#7a736b]">+226 66 30 63 63</p>
+              <p className="mt-1 text-[13px] text-[#7a736b]">+226 66 49 05 05</p>
             </div>
 
             <div className="mb-10">
@@ -129,13 +130,13 @@ export default function ContactPage() {
       <section style={{ background: "#1a1a1a" }} className="px-[60px] py-16 max-md:px-8 max-sm:px-5">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <div>
-            <span className="text-[10px] tracking-[.18em] uppercase text-[#B8860B] mb-4 block font-sans">Acquisitions</span>
-            <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(28px, 4vw, 56px)", fontWeight: 300, color: "#ffffff", lineHeight: 1.1 }}>Acquire a Work</h2>
-            <p className="mt-4 text-[13px] text-[#a09a90] max-w-md leading-relaxed">Browse the collection online or contact the studio directly for acquisition inquiries, pricing, and availability.</p>
+            <span className="text-[10px] tracking-[.18em] uppercase text-[#B8860B] mb-4 block font-sans">{t.acquisitionsLabel}</span>
+            <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(28px, 4vw, 56px)", fontWeight: 300, color: "#ffffff", lineHeight: 1.1 }}>{t.acquireWork}</h2>
+            <p className="mt-4 text-[13px] text-[#a09a90] max-w-md leading-relaxed">{t.browseCollection}</p>
           </div>
           <div className="flex flex-col gap-4">
-            <a href="mailto:studiohamedouattarabf@gmail.com?subject=Acquisition Enquiry" className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[.2em] uppercase font-sans text-black transition-colors hover:opacity-90" style={{ background: "#B8860B" }}>Email the Studio</a>
-            <a href="https://wa.me/22666306363" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[.2em] uppercase font-sans text-white border border-[#a09a90] transition-colors hover:border-[#B8860B] hover:text-[#B8860B]">WhatsApp</a>
+            <a href="mailto:studiohamedouattarabf@gmail.com?subject=Acquisition%20Enquiry" className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[.2em] uppercase font-sans text-black transition-colors hover:opacity-90" style={{ background: "#B8860B" }}>{t.emailStudio}</a>
+            <a href="https://wa.me/22666306363" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[.2em] uppercase font-sans text-[#a09a90] border border-[#3a3a3a] transition-colors hover:border-[#B8860B] hover:text-[#B8860B]">{t.whatsappOptional}</a>
             <a href="https://www.friedmanbenda.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[.2em] uppercase font-sans text-[#a09a90] border border-[#3a3a3a] transition-colors hover:border-[#B8860B] hover:text-[#B8860B]">Friedman Benda Gallery</a>
           </div>
         </div>
