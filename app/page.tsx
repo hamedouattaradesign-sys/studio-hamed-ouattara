@@ -106,17 +106,17 @@ export default function HomePage() {
           <span className="font-sans text-[11px] tracking-[.14em] uppercase whitespace-nowrap" style={{ color: "#B8860B" }}>Lire l&apos;article →</span>
         </a>
 
-        {/* Bushman Café */}
+        {/* Bushman Café — résidence de création */}
         <div className="flex flex-col md:flex-row md:items-start justify-between px-[60px] py-10 max-md:px-8 max-sm:px-5" style={{ gap: "40px" }}>
           <div className="flex-1">
-            <p className="font-sans text-[10px] tracking-[.16em] uppercase mb-3" style={{ color: "#B8860B" }}>À venir · 14 – 27 Juin 2026</p>
-            <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(28px, 4vw, 64px)", fontWeight: 300, letterSpacing: ".04em", color: "#ffffff", lineHeight: 1 }}>Bushman Café</h2>
-            <p className="font-sans mt-2 text-[12px]" style={{ color: "rgba(255,255,255,.5)" }}>Abidjan, Côte d&apos;Ivoire · Vernissage Mardi 16 Juin 2026, 18h</p>
-            <p className="font-sans mt-3 text-[12px] leading-relaxed" style={{ color: "rgba(255,255,255,.6)", maxWidth: "400px" }}>Hamed Ouattara, KAALA, TN Collection, Bogoké Collectif — designers burkinabè à Abidjan.</p>
+            <p className="font-sans text-[10px] tracking-[.16em] uppercase mb-3" style={{ color: "#B8860B" }}>En cours · 1er – 30 Juillet 2026</p>
+            <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(28px, 4vw, 64px)", fontWeight: 300, letterSpacing: ".04em", color: "#ffffff", lineHeight: 1 }}>Résidence de création</h2>
+            <p className="font-sans mt-2 text-[12px]" style={{ color: "rgba(255,255,255,.5)" }}>Bushman Café · Abidjan, Côte d&apos;Ivoire</p>
+            <p className="font-sans mt-3 text-[12px] leading-relaxed" style={{ color: "rgba(255,255,255,.6)", maxWidth: "400px" }}>Créer. Transmettre. Relier. L&apos;art comme pont entre les peuples — Hamed Ouattara, artiste &amp; designer pluridisciplinaire, en résidence au Bushman Café.</p>
             <a href="/exhibitions" className="inline-block mt-6 font-sans text-[10px] tracking-[.16em] uppercase border-b pb-px transition-colors hover:opacity-70" style={{ color: "#B8860B", borderColor: "#B8860B" }}>En savoir plus →</a>
           </div>
           <div className="flex-shrink-0">
-            <img src="/images/affiche-bushman.jpg" alt="Exposition Bushman Café Abidjan 2026" style={{ width: "220px", height: "auto", display: "block" }} />
+            <img src="/images/affiche-residence-bushman.jpg" alt="Résidence de création Hamed Ouattara — Bushman Café, Abidjan, Juillet 2026" style={{ width: "220px", height: "auto", display: "block" }} />
           </div>
         </div>
       </section>

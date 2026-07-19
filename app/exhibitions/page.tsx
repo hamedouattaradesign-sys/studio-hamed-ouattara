@@ -6,6 +6,12 @@ const exhibitions = [
   {
     year: "2026",
     location: "Abidjan, Côte d'Ivoire",
+    title: "Résidence de création — Bushman Café",
+    venue: "Bushman Café, Abidjan · 1er au 30 Juillet 2026",
+  },
+  {
+    year: "2026",
+    location: "Abidjan, Côte d'Ivoire",
     title: "Bushman Café — Designers Burkinabè",
     venue: "Bushman Café, Abidjan · 14 au 27 Juin 2026 · Vernissage 16 Juin 18h",
   },
