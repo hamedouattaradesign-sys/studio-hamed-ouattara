@@ -85,6 +85,17 @@ export type Translations = {
   sendMessage:         string;
   whereToFindUs:       string;
   locationsTitle:      string;
+  contactStudioLabel:  string;
+  contactOuagadougouLabel: string;
+  contactAtlantaLabel: string;
+  contactEmailLabel:   string;
+  contactRepresentationLabel: string;
+  contactMessageSection: string;
+  formNameLabel:       string;
+  formSubjectLabel:    string;
+  formMessageLabel:    string;
+  messageSentTitle:    string;
+  messageSentDesc:     string;
   previous:            string;
   next:                string;
   viewAllSeries:       string;
@@ -186,6 +197,17 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Send Message",
     whereToFindUs:       "Where to find us",
     locationsTitle:      "Locations",
+    contactStudioLabel:  "Studio",
+    contactOuagadougouLabel: "Ouagadougou",
+    contactAtlantaLabel: "Atlanta",
+    contactEmailLabel:   "Email",
+    contactRepresentationLabel: "Representation",
+    contactMessageSection: "Message",
+    formNameLabel:       "Name",
+    formSubjectLabel:    "Subject",
+    formMessageLabel:    "Message",
+    messageSentTitle:    "Message sent.",
+    messageSentDesc:     "We will reply within 48 hours.",
     previous:            "Previous",
     next:                "Next",
     viewAllSeries:       "View All Series →",
@@ -284,6 +306,17 @@ const T: Record<Lang, Translations> = {
     sendMessage:         "Envoyer",
     whereToFindUs:       "Où nous trouver",
     locationsTitle:      "Adresses",
+    contactStudioLabel:  "Studio",
+    contactOuagadougouLabel: "Ouagadougou",
+    contactAtlantaLabel: "Atlanta",
+    contactEmailLabel:   "Email",
+    contactRepresentationLabel: "Représentation",
+    contactMessageSection: "Message",
+    formNameLabel:       "Nom",
+    formSubjectLabel:    "Sujet",
+    formMessageLabel:    "Message",
+    messageSentTitle:    "Message envoyé.",
+    messageSentDesc:     "Nous vous répondrons sous 48 heures.",
     previous:            "Précédent",
     next:                "Suivant",
     viewAllSeries:       "Toutes les séries →",
